@@ -89,26 +89,26 @@ This is not an exhaustive list.
 
 <!-- weekly activity https://github.com/AnthonyMichaelTDM/waka-readme-stats -->
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-66%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-66%20hrs%2023%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2105 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
-🌆 Daytime                5626 commits        ██████░░░░░░░░░░░░░░░░░░░   22.60 % 
-🌃 Evening                10938 commits       ███████████░░░░░░░░░░░░░░   43.94 % 
-🌙 Night                  6225 commits        ██████░░░░░░░░░░░░░░░░░░░   25.01 % 
+🌞 Morning                2118 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+🌆 Daytime                5626 commits        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+🌃 Evening                10938 commits       ███████████░░░░░░░░░░░░░░   43.91 % 
+🌙 Night                  6226 commits        ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
 Monday                   3735 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-Tuesday                  3167 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
-Wednesday                4056 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.29 % 
-Thursday                 3575 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Friday                   4227 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
-Saturday                 3459 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-Sunday                   2675 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Tuesday                  3167 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
+Wednesday                4056 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
+Thursday                 3575 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Friday                   4240 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+Saturday                 3460 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Sunday                   2675 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
 ```
 
 
@@ -116,43 +116,45 @@ Sunday                   2675 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 15 hrs 49 mins      ██████████████░░░░░░░░░░░   55.88 % 
-Rust                     6 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   23.45 % 
-Python                   3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
-Other                    1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-Makefile                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Markdown                 16 hrs 59 mins      ████████████░░░░░░░░░░░░░   49.66 % 
+Rust                     7 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
+Python                   3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
+Go                       2 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Other                    2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 🔥 Editors: 
-Obsidian                 14 hrs 9 mins       ████████████░░░░░░░░░░░░░   49.99 % 
-VS Code                  11 hrs 14 mins      ██████████░░░░░░░░░░░░░░░   39.67 % 
-Copilot CLI              2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
-Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+VS Code                  15 hrs 45 mins      ████████████░░░░░░░░░░░░░   46.08 % 
+Obsidian                 15 hrs 30 mins      ███████████░░░░░░░░░░░░░░   45.35 % 
+Copilot CLI              2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
+Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 💻 Operating System: 
-Linux                    28 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    34 hrs 12 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 3 mins (21.36%)
+⏱ AI Coding Time: 6 hrs 24 mins (18.72%)
 
-✍️ 327 lines written by AI, 65,909 lines written by hand (0.49% AI-written)
+✍️ 327 lines written by AI, 66,076 lines written by hand (0.49% AI-written)
 
-🔤 680,986 Input Tokens, 91,623 Output Tokens
+🔤 727,637 Input Tokens, 91,841 Output Tokens
 
-💵 $43.95 Estimated AI Cost This Week
+💵 $44.10 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 78 AI Prompts
+🧠 14 AI Sessions, 85 AI Prompts
 
 Code                     440 lines           █████████████████░░░░░░░░   67.28 % 
 GPT                      126 lines           █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
 Opus                     88 lines            ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Github-Copilot           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.49% of written lines came from AI
-📝 Concise Prompter — average 230 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 221 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🔍 Hands-On Reviewer — 99.51% of changed lines were hand-edited
 ```
 
@@ -169,7 +171,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27 05, 2026 08:27:27 UTC
+ Last Updated on 02 05, 2026 21:02:39 UTC
 <!--END_SECTION:waka-->
 
 
