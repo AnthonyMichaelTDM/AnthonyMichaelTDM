@@ -95,15 +95,15 @@ This is not an exhaustive list.
 
 ```text
 🌞 Morning                2219 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-🌆 Daytime                5615 commits        ██████░░░░░░░░░░░░░░░░░░░   22.49 % 
-🌃 Evening                10921 commits       ███████████░░░░░░░░░░░░░░   43.75 % 
+🌆 Daytime                5616 commits        ██████░░░░░░░░░░░░░░░░░░░   22.49 % 
+🌃 Evening                10921 commits       ███████████░░░░░░░░░░░░░░   43.74 % 
 🌙 Night                  6210 commits        ██████░░░░░░░░░░░░░░░░░░░   24.87 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
 Monday                   3734 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-Tuesday                  3161 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
+Tuesday                  3162 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
 Wednesday                4055 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
 Thursday                 3575 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
 Friday                   4332 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
@@ -116,46 +116,45 @@ Sunday                   2658 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 18 hrs 20 mins      █████████████░░░░░░░░░░░░   52.52 % 
-Rust                     7 hrs 34 mins       █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
-Python                   2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-Go                       2 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-Other                    2 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Markdown                 14 hrs 9 mins       ████████████░░░░░░░░░░░░░   46.01 % 
+Rust                     7 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.62 % 
+Go                       2 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
+Other                    2 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
+Python                   2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
 
 🔥 Editors: 
-Obsidian                 17 hrs 22 mins      ████████████░░░░░░░░░░░░░   49.76 % 
-VS Code                  14 hrs 36 mins      ██████████░░░░░░░░░░░░░░░   41.85 % 
-Copilot CLI              2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Obsidian                 16 hrs 22 mins      █████████████░░░░░░░░░░░░   53.22 % 
+VS Code                  11 hrs 27 mins      █████████░░░░░░░░░░░░░░░░   37.25 % 
+Copilot CLI              2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
+Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 
 💻 Operating System: 
-Linux                    34 hrs 55 mins      █████████████████████████   100.00 % 
+Linux                    30 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 24 mins (18.33%)
+⏱ AI Coding Time: 3 hrs 39 mins (11.89%)
 
-✍️ 327 lines written by AI, 14,058 lines written by hand (2.27% AI-written)
+✍️ 239 lines written by AI, 13,960 lines written by hand (1.68% AI-written)
 
-🔤 1,758,535 Input Tokens, 152,112 Output Tokens
+🔤 1,278,759 Input Tokens, 61,969 Output Tokens
 
-💵 $8.04 Estimated AI Cost This Week
+💵 $2.05 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 85 AI Prompts
+🧠 9 AI Sessions, 40 AI Prompts
 
-Code                     440 lines           █████████████████░░░░░░░░   67.28 % 
-GPT                      126 lines           █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
-Opus                     88 lines            ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Code                     440 lines           ███████████████████░░░░░░   77.74 % 
+GPT                      126 lines           ██████░░░░░░░░░░░░░░░░░░░   22.26 % 
 Github-Copilot           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 2.27% of written lines came from AI
-📝 Concise Prompter — average 221 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 97.72% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 1.68% of written lines came from AI
+📝 Concise Prompter — average 363 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 98.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Rust** 
@@ -171,7 +170,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 56 08, 2026 23:56:30 UTC
+ Last Updated on 06 09, 2026 12:06:55 UTC
 <!--END_SECTION:waka-->
 
 
