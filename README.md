@@ -89,71 +89,7 @@ This is not an exhaustive list.
 
 <!-- weekly activity https://github.com/AnthonyMichaelTDM/waka-readme-stats -->
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-66%20hrs%2036%20mins-blue?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                2249 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-🌆 Daytime                5616 commits        ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-🌃 Evening                10922 commits       ███████████░░░░░░░░░░░░░░   43.69 % 
-🌙 Night                  6211 commits        ██████░░░░░░░░░░░░░░░░░░░   24.85 % 
-```
-📅 **I'm Most Productive on Friday** 
-
-```text
-Monday                   3734 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Tuesday                  3162 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
-Wednesday                4057 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
-Thursday                 3575 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
-Friday                   4362 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
-Saturday                 3450 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
-Sunday                   2658 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Markdown                 11 hrs 7 mins       ████████████████░░░░░░░░░   62.88 % 
-Go                       2 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
-Other                    2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-Rust                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
-TOML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
-
-🔥 Editors: 
-Obsidian                 12 hrs 44 mins      ██████████████████░░░░░░░   72.03 % 
-VS Code                  4 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.81 % 
-Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
-
-💻 Operating System: 
-Linux                    17 hrs 41 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 34 mins (3.2%)
-
-✍️ 0 lines written by AI, 791 lines written by hand (0.0% AI-written)
-
-🔤 107,206 Input Tokens, 218 Output Tokens
-
-💵 $0.19 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 15 AI Prompts
-
-Github-Copilot           0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 114 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
-```
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-67%20hrs%2056%20mins-blue?style=flat)
 
 **I Mostly Code in Rust** 
 
@@ -168,7 +104,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17 12, 2026 06:17:23 UTC
+ Last Updated on 01 13, 2026 05:01:27 UTC
 <!--END_SECTION:waka-->
 
 
