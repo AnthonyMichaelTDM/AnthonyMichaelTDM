@@ -97,13 +97,13 @@ This is not an exhaustive list.
 🌞 Morning                2256 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
 🌆 Daytime                5617 commits        ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
 🌃 Evening                10924 commits       ███████████░░░░░░░░░░░░░░   43.68 % 
-🌙 Night                  6212 commits        ██████░░░░░░░░░░░░░░░░░░░   24.84 % 
+🌙 Night                  6213 commits        ██████░░░░░░░░░░░░░░░░░░░   24.84 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
 Monday                   3734 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Tuesday                  3162 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
+Tuesday                  3163 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
 Wednesday                4057 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
 Thursday                 3575 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 Friday                   4369 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
@@ -116,28 +116,25 @@ Sunday                   2660 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 16 hrs 39 mins      ██████████████████████░░░   86.61 % 
-Other                    2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-C                        2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
-C++                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-Rust                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Markdown                 11 hrs 3 mins       ██████████████████████░░░   87.67 % 
+Other                    1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
 
 🔥 Editors: 
-Obsidian                 14 hrs 32 mins      ███████████████████░░░░░░   75.59 % 
-VS Code                  3 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.79 % 
-Copilot CLI              53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Obsidian                 8 hrs 1 min         ████████████████░░░░░░░░░   63.61 % 
+VS Code                  3 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   29.34 % 
+Copilot CLI              53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    19 hrs 14 mins      █████████████████████████   100.00 % 
+Linux                    12 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 33 mins (8.1%)
+⏱ AI Coding Time: 1 hr 33 mins (12.35%)
 
-✍️ 405 lines written by AI, 1,678 lines written by hand (19.44% AI-written)
+✍️ 405 lines written by AI, 1,674 lines written by hand (19.48% AI-written)
 
 🔤 739,747 Input Tokens, 6,944 Output Tokens
 
@@ -148,10 +145,10 @@ Linux                    19 hrs 14 mins      ███████████�
 GPT                      407 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 19.44% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 19.48% of written lines came from AI
 📝 Concise Prompter — average 121 characters per prompt
 🔁 Iterative Prompter — average 15 prompts per session
-🔍 Hands-On Reviewer — 92.19% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 92.17% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Rust** 
@@ -167,7 +164,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31 15, 2026 10:31:03 UTC
+ Last Updated on 19 16, 2026 06:19:06 UTC
 <!--END_SECTION:waka-->
 
 
