@@ -91,6 +91,68 @@ This is not an exhaustive list.
 <!--START_SECTION:waka-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-72%20hrs%2019%20mins-blue?style=flat)
 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                2379 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
+🌆 Daytime                5624 commits        ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
+🌃 Evening                10927 commits       ███████████░░░░░░░░░░░░░░   43.45 % 
+🌙 Night                  6221 commits        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   3736 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Tuesday                  3165 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+Wednesday                4061 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+Thursday                 3581 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
+Friday                   4493 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
+Saturday                 3454 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Sunday                   2661 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Markdown                 2 hrs 19 mins       ███████████████░░░░░░░░░░   59.00 % 
+Other                    41 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Git Config               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
+Makefile                 16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
+C                        7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+
+🔥 Editors: 
+VS Code                  2 hrs 48 mins       ██████████████████░░░░░░░   70.99 % 
+Claude Code              1 hr 3 mins         ███████░░░░░░░░░░░░░░░░░░   26.91 % 
+Obsidian                 4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+
+💻 Operating System: 
+Linux                    3 hrs 57 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 2 hrs 29 mins (63.09%)
+
+✍️ 111 lines written by AI, 281 lines written by hand (28.32% AI-written)
+
+🔤 679,212 Input Tokens, 99,816 Output Tokens
+
+💵 $8.31 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 26 AI Prompts
+
+Opus                     115 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 28.32% of written lines came from AI
+📄 Detailed Prompter — average 650 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 82.78% of changed lines were hand-edited
+```
+
 **I Mostly Code in Rust** 
 
 ```text
@@ -104,7 +166,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 23 24, 2026 19:23:23 UTC
+ Last Updated on 03 25, 2026 07:03:09 UTC
 <!--END_SECTION:waka-->
 
 
