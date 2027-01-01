@@ -89,26 +89,26 @@ This is not an exhaustive list.
 
 <!-- weekly activity https://github.com/AnthonyMichaelTDM/waka-readme-stats -->
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-72%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2018%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2424 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-🌆 Daytime                5634 commits        ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
-🌃 Evening                10947 commits       ███████████░░░░░░░░░░░░░░   43.38 % 
-🌙 Night                  6229 commits        ██████░░░░░░░░░░░░░░░░░░░   24.68 % 
+🌞 Morning                2425 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+🌆 Daytime                5634 commits        ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+🌃 Evening                10966 commits       ███████████░░░░░░░░░░░░░░   43.42 % 
+🌙 Night                  6231 commits        ██████░░░░░░░░░░░░░░░░░░░   24.67 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   3738 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-Tuesday                  3167 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-Wednesday                4063 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
-Thursday                 3603 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Friday                   4540 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-Saturday                 3459 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
-Sunday                   2664 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
+Monday                   3738 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Tuesday                  3167 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
+Wednesday                4063 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
+Thursday                 3609 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Friday                   4556 commits        █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
+Saturday                 3459 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Sunday                   2664 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
 ```
 
 
@@ -116,19 +116,44 @@ Sunday                   2664 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Go                       3 hrs 20 mins       ███████████████████░░░░░░   75.36 % 
+Markdown                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+JSON                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+Makefile                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  3 hrs 7 mins        ██████████████████░░░░░░░   70.54 % 
+Copilot CLI              1 hr 17 mins        ███████░░░░░░░░░░░░░░░░░░   29.09 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    4 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 hr 58 mins (44.62%)
+
+✍️ 4 lines written by AI, 934 lines written by hand (0.43% AI-written)
+
+🔤 625,160 Input Tokens, 82,937 Output Tokens
+
+💵 $4.40 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 25 AI Prompts
+
+Sonnet                   5 lines             █████████████████████████   100.00 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.43% of written lines came from AI
+📝 Concise Prompter — average 121 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🔍 Hands-On Reviewer — 99.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Rust** 
@@ -144,7 +169,7 @@ TeX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 43 01, 2027 07:43:37 UTC
+ Last Updated on 31 01, 2027 20:31:54 UTC
 <!--END_SECTION:waka-->
 
 
